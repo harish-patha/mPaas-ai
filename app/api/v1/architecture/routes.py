@@ -1,6 +1,6 @@
 from fastapi import APIRouter
-from api.v1.architecture.schemas import ArchitectureRequest
-from orchestrator.architecture import ArchitectureOrchestrator
+from app.api.v1.architecture.schemas import ArchitectureRequest
+from app.orchestrator.architecture import ArchitectureOrchestrator
 
 router = APIRouter(
     prefix="/architecture",

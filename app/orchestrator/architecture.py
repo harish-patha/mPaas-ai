@@ -1,5 +1,5 @@
-from core.llm_factory import get_llm
-from services.parser.json_parser import parse_llm_output
+from app.core.llm_factory import get_llm
+from app.services.parser.json_parser import parse_llm_output
 import json
 import time
 

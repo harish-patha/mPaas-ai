@@ -1,6 +1,6 @@
-from services.llm.local import LocalLLM
-from services.llm.openai import OpenAILLM
-from core.config import settings
+from app.services.llm.local import LocalLLM
+from app.services.llm.openai import OpenAILLM
+from app.core.config import settings
 
 
 def get_llm(provider: str = None):

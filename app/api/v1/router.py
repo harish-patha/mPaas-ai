@@ -1,5 +1,5 @@
 from fastapi import APIRouter
-from api.v1.architecture.routes import router as architecture_router
+from app.api.v1.architecture.routes import router as architecture_router
 
 api_router = APIRouter()
 

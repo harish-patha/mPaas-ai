@@ -1,6 +1,6 @@
 import httpx
-from services.llm.base import BaseLLM
-from core.config import settings
+from app.services.llm.base import BaseLLM
+from app.core.config import settings
 
 
 class LocalLLM(BaseLLM):
